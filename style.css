@@ -1,0 +1,141 @@
+/* --- RESET / base --- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #333;
+  background: url("imagens/fundo.jpg") no-repeat center center fixed;
+  background-size: cover;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 20px;
+  width: 90%;
+}
+
+/* ============================
+   TÍTULO - FORÇA APLICAR (substitui .logo/.subtitle)
+   ============================ */
+header.titulo {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* seletor específico e com !important para evitar conflitos de regras antigas */
+header.titulo h1 {
+  font-size: 48px !important;
+  font-weight: 800;
+  color: #1d72f3 !important; /* azul */
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* ícone maior e alinhado */
+header.titulo h1 i {
+  font-size: 52px !important;
+  line-height: 1;
+  /* se quiser o ícone dentro de um círculo, descomente as linhas abaixo */
+  /* 
+  width: 64px;
+  height: 64px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e9f2ff;
+  */
+}
+
+/* subtítulo abaixo do h1 */
+header.titulo p {
+  font-size: 18px !important;
+  color: #444 !important;
+  margin: 8px 0 18px 0;
+}
+
+/* Foto do cuidador adaptável */
+.profile img {
+  width: 40%;
+  max-width: 140px;
+  height: auto;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+/* demais estilos (básicos) */
+h2 {
+  margin: 10px 0;
+}
+
+.desc {
+  font-size: 14px;
+  color: #000000ff;
+  margin-bottom: 25px;
+}
+
+.buttons button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #1d72f3;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.buttons button:hover {
+  transform: scale(1.05);
+  background: #1559c1;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 14px;
+  color: #000000ff;
+}
+
+/* ============================
+   Responsividade
+   ============================ */
+@media (max-width: 600px) {
+  header.titulo h1 {
+    font-size: 32px !important;
+  }
+  header.titulo p {
+    font-size: 14px !important;
+  }
+  h2 {
+    font-size: 18px;
+  }
+  .desc {
+    font-size: 13px;
+  }
+  .buttons button {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+@media (min-width: 900px) {
+  .container {
+    max-width: 600px;
+  }
+  header.titulo h1 {
+    font-size: 56px !important;
+  }
+  h2 {
+    font-size: 24px;
+  }
+  .desc {
+    font-size: 16px;
+  }
+}
